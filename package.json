@@ -1,0 +1,26 @@
+{
+  "name": "kadirana-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kadirane Ceylon Cinnamon (KCC) website built with Gatsby",
+  "scripts": {
+    "develop": "gatsby develop",
+    "start": "gatsby develop",
+    "build": "gatsby build",
+    "serve": "gatsby serve",
+    "clean": "gatsby clean",
+    "deploy": "gatsby build && wrangler pages deploy public --project-name kadirane --branch main"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "gatsby": "^5.16.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "parse5": "^8.1.1",
+    "wrangler": "^3.114.17"
+  }
+}

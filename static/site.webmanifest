@@ -1,0 +1,15 @@
+{
+  "name": "Kadirana Ceylon Cinnamon",
+  "short_name": "Kadirana",
+  "description": "True Ceylon cinnamon from Sri Lanka since 1880. An eighteenth-century family legacy, renewed.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8f3e9",
+  "theme_color": "#39251c",
+  "icons": [
+    { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/maskable-icon-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
